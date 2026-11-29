@@ -1,0 +1,22 @@
+Week 2 report: −2.01R. 🔴
+
+Gold hit a 15-month low on Wednesday ($3,427), then bounced $259 by Friday. The bot sat out Monday to Wednesday, then sold twice with the 4-hour trend. Both trades were stopped by the bounce.
+
+📊 Scoreboard
+Broker balance: €8,558.29 → €7,640.27
+Week P&L (trades): −€964.92 (−11.3%)
+2 trades · 0 wins · 2 losses · max drawdown −11.2%
+
+📌 Trade #3: SELL XAU/USD, Dip setup, stop loss hit (−1.00R)
+📌 Trade #4: SELL XAU/USD, pullback setup, stop loss hit (−1.01R)
+
+🧠 Lessons
+Technical: wait for the zone, or don't trade.
+Macro: the Fed sets the trend; a thin holiday market sets the timing.
+Psychological: two stops in a day is −2R, not a broken system.
+
+Next week: JOLTS + ISM (Tue), ISM services (Thu), US jobs report (Fri), Fed on Dec 9.
+
+Personal view, not financial advice. Trading involves risk of loss.
+
+#XAUUSD #gold #tradingbot #algotrading #goldtrading
