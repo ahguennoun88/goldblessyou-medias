@@ -212,7 +212,7 @@ def money(x):
 
 
 def build_html(a, ref, prev_close, prev_pct, prev_day, cat_title, cat_desc, levels=None, candles=None, prev_obj=None,
-               open_trades=None, capital=None):
+               open_trades=None, capital=None, bias_strength=None):
     e = html.escape
     bias = (a.get("h4_bias") or "").lower()
     if bias == "bullish":
@@ -221,6 +221,9 @@ def build_html(a, ref, prev_close, prev_pct, prev_day, cat_title, cat_desc, leve
         bias_label, bias_color, bias_icon = "Bearish", BEAR, ICON_DOWN
     else:
         bias_label, bias_color, bias_icon = "Neutral", NEUTRAL, ICON_FLAT
+    if bias_strength:                      # nuance editoriale (ex. « Weak »), le sens reste celui du bot
+        bias_label = (f'<span>{bias_label}<span style="color: #A69F90; font-weight: 500"> · </span>'
+                      f'<span style="opacity: 0.6">{e(bias_strength)}</span></span>')   # un seul element flex
 
     decision = (a.get("decision") or "HOLD").upper()
     decision_text = {"HOLD": "No entry signal — waiting for a setup",
@@ -329,6 +332,7 @@ def main():
     ap.add_argument("--no-trades", action="store_true", help="ne pas afficher les positions ouvertes")
     ap.add_argument("--challenge", help="challenge_YYYY-MM-DD.json ; defaut : a cote du daily")
     ap.add_argument("--no-capital", action="store_true", help="ne pas afficher le capital")
+    ap.add_argument("--bias-strength", help="nuance affichee apres le biais H4 du bot (ex. Weak)")
     a = ap.parse_args()
     doc = json.loads(Path(a.json).read_text(encoding="utf-8"))
     analysis = doc.get("analysis")
@@ -342,7 +346,8 @@ def main():
         print(f"NIVEAUX : {note}", file=sys.stderr)
     prev_obj = {"value": a.prev_close, "pct": a.prev_close_pct, "day": a.prev_day} if a.prev_close is not None else None
     render(build_html(analysis, ref, a.prev_close, a.prev_close_pct, a.prev_day, a.catalyst_title, a.catalyst_desc,
-                      doc.get("levels"), doc.get("candles_h1"), prev_obj, open_trades(a, ref), load_capital(a, ref)), a.out)
+                      doc.get("levels"), doc.get("candles_h1"), prev_obj, open_trades(a, ref), load_capital(a, ref),
+                      a.bias_strength), a.out)
     print(f"OK {a.out}")
 
 
