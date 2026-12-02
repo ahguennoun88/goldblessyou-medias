@@ -91,7 +91,8 @@ def fix_broken_swings(levels, candles):
     """Garde-fou : un swing low enfonce par une bougie POSTERIEURE a sa formation (ou un swing high depasse) est deja casse.
     On le remplace par le plus bas/haut sur 20 periodes du bot (support_20p / resistance_20p), si celui-ci tient sur
     ces memes bougies ; sinon on garde la valeur du bot. Chaque cas est signale. Bougie de formation = celle dont le
-    plus bas (ou plus haut) egale le swing ; introuvable -> simple avertissement, aucune correction."""
+    plus bas (ou plus haut) egale le swing ; introuvable -> swing anterieur au graphique, toutes les bougies lui sont
+    posterieures."""
     cs = [c for c in (candles or []) if c.get("l") is not None and c.get("h") is not None]
     if not levels or not cs:
         return []
@@ -107,12 +108,13 @@ def fix_broken_swings(levels, candles):
         ext = min(c["l"] for c in after) if sign == 1 else max(c["h"] for c in after)
         if sign * (v - ext) <= 0.005:          # le niveau tient
             continue
-        if not idx:                            # origine du swing inconnue : on ne corrige pas a l'aveugle
-            notes.append(f"A VERIFIER {key} {v} : bougie de formation absente du graphique et depassee par {ext} ; valeur du bot conservee")
-            continue
+        # Bougie de formation absente du graphique : le swing est anterieur a la fenetre affichee, donc toutes les
+        # bougies affichees lui sont posterieures et le depassement est un vrai cassage -> meme correction.
+        origin = "formation hors graphique (anterieure)" if not idx else "extreme ulterieur"
         if a is not None and sign * (a - ext) <= 0.005:
             levels[key] = a
-            notes.append(f"{key} {v} deja casse (extreme ulterieur : {ext}) -> remplace par {alt} = {a}")
+            levels[key + "_src"] = alt          # libelle exact : ce n'est pas un swing du bot
+            notes.append(f"{key} {v} deja casse ({origin} : {ext}) -> remplace par {alt} = {a}")
         else:
             notes.append(f"ATTENTION {key} {v} deja casse (extreme ulterieur : {ext}) et {alt} = {a} ne tient pas : valeur du bot conservee, a verifier")
     return notes
@@ -139,6 +141,7 @@ def build_chart(candles, levels, prev_close, price=None, height=430):
         return ""
     levels = levels or {}
     src = lambda base, k: {"swing_high": "Swing high", "swing_low": "Swing low",
+                           "support_20p": "20-bar low", "resistance_20p": "20-bar high",
                            **{f"R{i}": f"R{i} resistance" for i in (1, 2, 3)}, **{f"S{i}": f"S{i} support" for i in (1, 2, 3)}}.get(
         levels.get(k), f"{base} {levels[k]}" if levels.get(k) else base)
     lines = [(src("Resistance", "key_resistance_src"), first(levels, "key_resistance", "resistance"), BEAR, "8 8"),
