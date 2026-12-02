@@ -141,7 +141,7 @@ def build_chart(candles, levels, prev_close, price=None, height=430):
         return ""
     levels = levels or {}
     src = lambda base, k: {"swing_high": "Swing high", "swing_low": "Swing low",
-                           "support_20p": "20-bar low", "resistance_20p": "20-bar high",
+                           "support_20p": "Support", "resistance_20p": "Resistance",
                            **{f"R{i}": f"R{i} resistance" for i in (1, 2, 3)}, **{f"S{i}": f"S{i} support" for i in (1, 2, 3)}}.get(
         levels.get(k), f"{base} {levels[k]}" if levels.get(k) else base)
     lines = [(src("Resistance", "key_resistance_src"), first(levels, "key_resistance", "resistance"), BEAR, "8 8"),
