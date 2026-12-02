@@ -155,6 +155,11 @@ def build_chart(candles, levels, prev_close, price=None, height=430):
     if levels.get("key_support_src") not in (None, "S1") and piv.get("pivot_s1") is not None:
         lines.append(("S1 support", piv["pivot_s1"], BULL, "2 6"))     # idem pour S1
     lines = [x for x in lines if x[1] is not None]
+    kept = []                                # pas deux lignes au meme prix : < 0,1 % d'ecart -> on garde la premiere (prioritaire)
+    for x in lines:
+        if all(abs(x[1] - k[1]) > 0.001 * k[1] for k in kept):
+            kept.append(x)
+    lines = kept
     W, H, L, R, T, B = 900, height, 4, 142, 16, 40
     vals = [c["h"] for c in cs] + [c["l"] for c in cs] + [v for _, v, _, _ in lines]
     lo, hi = min(vals), max(vals)
