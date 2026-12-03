@@ -39,7 +39,7 @@
   },
   "4": {
     "open": "skipped (clôturé avant publication ; story stories/2026-12-03_trade4_open.jpg préparée le 2026-12-03T09:36+01:00 jamais validée)",
-    "close": "prepared 2026-12-03T11:40+01:00 (carrousel posts/2026-12-03_trade4_close, affiche Trade #5)",
+    "close": "prepared 2026-12-03T22:45+01:00 (carrousel posts/2026-12-03_trade4_close, affiche Trade #5 ; v2 refait avec le JSON du bot de 22:05 : TP touché +3.50R +360.62 EUR, balance broker 8053.92 ; v1 de 11:40 à +0.22R remplacée, validé par Ahmed)",
     "display_no": 5
   }
 }
