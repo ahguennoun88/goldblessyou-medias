@@ -3,6 +3,6 @@ BUY XAU/USD · Zone setup · London session
 Entry: 3,664.57 → Exit: 3,768.94
 Exit: take profit hit
 Result: +3.50R · +€360.62
-Duration: 1h39 (09:00 → 10:38 CET)
+Duration: 5h21 (09:00 → 14:21 CET)
 Personal view, not financial advice. Trading involves risk of loss.
 #gold #xauusd #tradingbot #algotrading #goldtrading
