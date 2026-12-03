@@ -39,7 +39,7 @@
   },
   "4": {
     "open": "skipped (clôturé avant publication ; story stories/2026-12-03_trade4_open.jpg préparée le 2026-12-03T09:36+01:00 jamais validée)",
-    "close": "prepared 2026-12-03T23:00+01:00 (carrousel posts/2026-12-03_trade4_close, affiche Trade #5 ; v3 : TP touché +3.50R +360.62 EUR, balance broker 8053.92 ; clôture corrigée à 14:21 CET / 5h21 par Ahmed (closed_at 10:38 du bot = bug, TP touché dans la bougie H1 de 14:00) ; v1 de 11:40 à +0.22R remplacée)",
+    "close": "published https://www.instagram.com/p/DggNc4YIZeR/ (carrousel 2 slides, affiche Trade #5, publié 2026-12-03 ~23:10 CET ; TP +3.50R +360.62 EUR, balance broker 8053.92 ; clôture corrigée à 14:21 / 5h21 par Ahmed, closed_at 10:38 du bot = bug)",
     "display_no": 5
   }
 }
