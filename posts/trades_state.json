@@ -14,8 +14,8 @@
     "display_no": 1
   },
   "5": {
-    "open": "skipped (trade historique du 18/09/2026, journal v97, export apparu le 13/11 - pas un nouveau trade)",
-    "close": "skipped (trade historique du 18/09/2026, journal v97, export apparu le 13/11 - pas un nouveau trade)"
+    "open": "skipped (doublon du trade 4 : même db_id 31, ouvert 03/12 09:00 → 10:38 ; export de test v104 du 2026-12-03T18:44 avec numérotation décalée, mode test sans --challenge-start)",
+    "close": "skipped (doublon du trade 4 : même db_id 31, ouvert 03/12 09:00 → 10:38 ; export de test v104 du 2026-12-03T18:44 avec numérotation décalée, mode test sans --challenge-start)"
   },
   "1": {
     "open": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)",
