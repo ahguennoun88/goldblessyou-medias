@@ -1,0 +1,8 @@
+Trade #5 closed: +0.22R 🟢
+BUY XAU/USD · Zone setup · London session
+Entry: 3,664.57 → Exit: 3,670.99
+Exit: closed before target (TP 3,768.94 not reached, stop not hit)
+Result: +0.22R · +€23.73
+Duration: 1h39 (09:00 → 10:38 CET)
+Personal view, not financial advice. Trading involves risk of loss.
+#gold #xauusd #tradingbot #algotrading #goldtrading

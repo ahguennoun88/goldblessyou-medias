@@ -1,45 +1,45 @@
 {
-  "_doc": "Etat des posts de trades (tache horaire :08). Ouverture = STORY 1080x1920, cloture = CARROUSEL 2 slides 1080x1350 (tools/render_trade_carousel.py). Par numero de trade : open/close = 'published <lien>' ou 'prepared <horodatage>' (apercu envoye, en attente du « publie » d'Ahmed). Ne jamais republier un trade marque 'published'.",
-  "_numbering": {
-    "offset": -1,
-    "_doc": "Numero affiche = trade_no du bot - offset. Historique : offset 23 (trade 24 du bot = Trade #1, decide le 12/11/2026). Le journal v104 repart a 1 : trade_no 1 du 19/11 = Trade #2 (publie). Depuis le 19/11/2026 (decision d'Ahmed) offset = -1 : prochain trade du bot (trade_no 2) = Trade #3."
-  },
-  "23": {
-    "open": "skipped (avant automatisation)",
-    "close": "skipped (avant automatisation)"
-  },
-  "24": {
-    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4028680875592284283 (story ; le post de fil https://www.instagram.com/p/DfovbRUF2Tv/ est a supprimer a la main)",
-    "close": "published https://www.instagram.com/p/DfpAnPYjfFM/ (carrousel 2 slides, affiche Trade #1)",
-    "display_no": 1
-  },
-  "5": {
-    "open": "skipped (trade historique du 18/09/2026, journal v97, export apparu le 13/11 - pas un nouveau trade)",
-    "close": "skipped (trade historique du 18/09/2026, journal v97, export apparu le 13/11 - pas un nouveau trade)"
-  },
-  "1": {
-    "open": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)",
-    "close": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)"
-  },
-  "1_2026-11-19": {
-    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4033987629263826670 (story)",
-    "close": "published https://www.instagram.com/p/Df8I2Jzl5lO/ (carrousel 2 slides, affiche Trade #2 via --display-no)",
-    "_note": "trade_no 1 du journal v104 (db_id 28, ouvert 19/11 18:00) - nouveau trade, distinct de la cle '1' (doublon du 12/11). Numerotation affichee a confirmer par Ahmed.",
-    "display_no": 2
-  },
-  "2": {
-    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4038807487381983219 (story, affiche Trade #3, contexte enrichi via --why)",
-    "close": "published https://www.instagram.com/p/DgPE9hzDoWU/ (carrousel 2 slides, affiche Trade #3, avec lesson)",
-    "display_no": 3
-  },
-  "3": {
-    "open": "skipped (clôturé avant publication ; story stories/2026-11-27_trade3_open.jpg préparée le 2026-11-27T17:08+01:00 jamais validée)",
-    "close": "published https://www.instagram.com/p/DgR41yRlJ0d/ (carrousel 2 slides, affiche Trade #4, avec lesson)",
-    "display_no": 4
-  },
-  "4": {
-    "open": "prepared 2026-12-03T09:36+01:00 (story stories/2026-12-03_trade4_open.jpg, affiche Trade #5)",
-    "close": null,
-    "display_no": 5
-  }
+ "_doc": "Etat des posts de trades (tache horaire :08). Ouverture = STORY 1080x1920, cloture = CARROUSEL 2 slides 1080x1350 (tools/render_trade_carousel.py). Par numero de trade : open/close = 'published <lien>' ou 'prepared <horodatage>' (apercu envoye, en attente du « publie » d'Ahmed). Ne jamais republier un trade marque 'published'.",
+ "_numbering": {
+  "offset": -1,
+  "_doc": "Numero affiche = trade_no du bot - offset. Historique : offset 23 (trade 24 du bot = Trade #1, decide le 12/11/2026). Le journal v104 repart a 1 : trade_no 1 du 19/11 = Trade #2 (publie). Depuis le 19/11/2026 (decision d'Ahmed) offset = -1 : prochain trade du bot (trade_no 2) = Trade #3."
+ },
+ "23": {
+  "open": "skipped (avant automatisation)",
+  "close": "skipped (avant automatisation)"
+ },
+ "24": {
+  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4028680875592284283 (story ; le post de fil https://www.instagram.com/p/DfovbRUF2Tv/ est a supprimer a la main)",
+  "close": "published https://www.instagram.com/p/DfpAnPYjfFM/ (carrousel 2 slides, affiche Trade #1)",
+  "display_no": 1
+ },
+ "5": {
+  "open": "skipped (trade historique du 18/09/2026, journal v97, export apparu le 13/11 - pas un nouveau trade)",
+  "close": "skipped (trade historique du 18/09/2026, journal v97, export apparu le 13/11 - pas un nouveau trade)"
+ },
+ "1": {
+  "open": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)",
+  "close": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)"
+ },
+ "1_2026-11-19": {
+  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4033987629263826670 (story)",
+  "close": "published https://www.instagram.com/p/Df8I2Jzl5lO/ (carrousel 2 slides, affiche Trade #2 via --display-no)",
+  "_note": "trade_no 1 du journal v104 (db_id 28, ouvert 19/11 18:00) - nouveau trade, distinct de la cle '1' (doublon du 12/11). Numerotation affichee a confirmer par Ahmed.",
+  "display_no": 2
+ },
+ "2": {
+  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4038807487381983219 (story, affiche Trade #3, contexte enrichi via --why)",
+  "close": "published https://www.instagram.com/p/DgPE9hzDoWU/ (carrousel 2 slides, affiche Trade #3, avec lesson)",
+  "display_no": 3
+ },
+ "3": {
+  "open": "skipped (clôturé avant publication ; story stories/2026-11-27_trade3_open.jpg préparée le 2026-11-27T17:08+01:00 jamais validée)",
+  "close": "published https://www.instagram.com/p/DgR41yRlJ0d/ (carrousel 2 slides, affiche Trade #4, avec lesson)",
+  "display_no": 4
+ },
+ "4": {
+  "open": "skipped (clôturé avant publication ; story stories/2026-12-03_trade4_open.jpg préparée le 2026-12-03T09:36+01:00 jamais validée)",
+  "close": "prepared 2026-12-03T11:40+01:00 (carrousel posts/2026-12-03_trade4_close, affiche Trade #5)",
+  "display_no": 5
+ }
 }
