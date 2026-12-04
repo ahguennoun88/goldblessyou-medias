@@ -41,5 +41,11 @@
     "open": "skipped (clôturé avant publication ; story stories/2026-12-03_trade4_open.jpg préparée le 2026-12-03T09:36+01:00 jamais validée)",
     "close": "published https://www.instagram.com/p/DggNc4YIZeR/ (carrousel 2 slides, affiche Trade #5, publié 2026-12-03 ~23:10 CET ; TP +3.50R +360.62 EUR, balance broker 8053.92 ; clôture corrigée à 14:21 / 5h21 par Ahmed, closed_at 10:38 du bot = bug)",
     "display_no": 5
+  },
+  "5_2026-12-04": {
+    "open": "prepared 2026-12-04T15:35+01:00 (story stories/2026-12-04_trade5_open.jpg)",
+    "close": null,
+    "_note": "trade_no 5 du journal v104 (db_id 32, BUY ouvert 04/12 15:00) - nouveau trade, distinct de la cle '5' (doublon db_id 31). Affiche Trade #6 (offset -1).",
+    "display_no": 6
   }
 }
