@@ -43,7 +43,7 @@
     "display_no": 5
   },
   "5_2026-12-04": {
-    "open": "prepared 2026-12-04T15:35+01:00 (story stories/2026-12-04_trade5_open.jpg)",
+    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4044777824464914170 (story, affiche Trade #6)",
     "close": null,
     "_note": "trade_no 5 du journal v104 (db_id 32, BUY ouvert 04/12 15:00) - nouveau trade, distinct de la cle '5' (doublon db_id 31). Affiche Trade #6 (offset -1).",
     "display_no": 6
