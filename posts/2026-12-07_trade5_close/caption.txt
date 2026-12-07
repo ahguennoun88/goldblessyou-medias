@@ -2,8 +2,8 @@ Trade #6 closed: +1.82R 🟢
 BUY XAU/USD · Dip setup · London/NY session
 Entry: 3,711.08 → Exit: 3,776.20
 Exit: trailing stop, locked in profit (TP 3,835.68 not reached)
-Result: +1.82R · +€1,318.08
+Result: +1.82R · +€1,303.23 (fees -€14.85)
 Duration: 59h13 (Fri 15:00 → Mon 02:12 CET)
-Held through the weekend gap with a plan, and let the trailing stop decide the exit.
+No need to hit the target to win: protecting profit with a trailing stop turned a 3.5R plan into a solid +1.82R.
 Personal view, not financial advice. Trading involves risk of loss.
 #gold #xauusd #tradingbot #algotrading #goldtrading
