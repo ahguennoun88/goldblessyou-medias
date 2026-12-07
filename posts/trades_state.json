@@ -44,7 +44,7 @@
   },
   "5_2026-12-04": {
     "open": "published https://www.instagram.com/stories/goldblessyou.xau/4044777824464914170 (story, affiche Trade #6)",
-    "close": null,
+    "close": "prepared 2026-12-07T03:35+01:00 (carrousel posts/2026-12-07_trade5_close, affiche Trade #6, +1.82R +1318.08 EUR, balance broker 9357.15, sans lesson)",
     "_note": "trade_no 5 du journal v104 (db_id 32, BUY ouvert 04/12 15:00) - nouveau trade, distinct de la cle '5' (doublon db_id 31). Affiche Trade #6 (offset -1).",
     "display_no": 6
   }
