@@ -1,0 +1,21 @@
+Week 4 report: +1.82R. 🟢
+
+Gold fell $213 between Wednesday's high ($3,854) and Friday's low ($3,641). The bot closed one trade on Monday, then took nothing through the Fed and the US inflation report.
+
+📊 Scoreboard
+Broker balance: €8,053.92 → €9,357.15
+Week P&L (trades): +€1,303.23 (+16.2%)
+1 trade · 1 win · 0 losses · fees −€14.85
+
+📌 Trade #6: BUY XAU/USD, Dip setup, closed by its trailing stop (+1.82R)
+
+🧠 Lessons
+Technical: a target reached without you is not an error. The stop did its job.
+Macro: on a Fed day, the first move is not the answer.
+Psychological: no setup, no trade. Even in the loudest week of the month.
+
+Next week: US producer prices (Tue), US retail sales (Wed), ECB and Bank of England (Thu), Bank of Japan (Fri).
+
+Personal view, not financial advice. Trading involves risk of loss.
+
+#XAUUSD #gold #tradingbot #algotrading #goldtrading
