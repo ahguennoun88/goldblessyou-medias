@@ -47,5 +47,10 @@
     "close": "published https://www.instagram.com/p/Dgo342gl5lo/ (carrousel 2 slides, affiche Trade #6, +1.82R, P&L net +1303.23 EUR apres frais -14.85 EUR deduits des soldes broker (export bot : fees 0), balance broker 9357.15, avec lesson, publie 2026-12-07)",
     "_note": "trade_no 5 du journal v104 (db_id 32, BUY ouvert 04/12 15:00) - nouveau trade, distinct de la cle '5' (doublon db_id 31). Affiche Trade #6 (offset -1).",
     "display_no": 6
+  },
+  "6": {
+    "open": "prepared 2026-12-16T21:40+01:00 (story stories/2026-12-16_trade6_open.jpg, contexte entry_analysis export v5)",
+    "close": null,
+    "display_no": 7
   }
 }
