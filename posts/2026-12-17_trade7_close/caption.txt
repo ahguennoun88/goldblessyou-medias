@@ -4,5 +4,6 @@ Entry: 3,679.17 → Exit: 3,700.11
 Exit: stop loss hit
 Result: -1.02R · -€331.77
 Duration: 5h33 (Thu 13:00 → Thu 18:32 CET)
+Takeaway: stop sat just below the real invalidation (R1 3,704.71 / Fib 78.6 3,702.38). Price tagged it at 3,700.11 and the setup died there. Loss capped at 1R.
 Personal view, not financial advice. Trading involves risk of loss.
 #gold #xauusd #tradingbot #algotrading #goldtrading
