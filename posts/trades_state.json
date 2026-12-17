@@ -49,8 +49,8 @@
     "display_no": 6
   },
   "6": {
-    "open": "prepared 2026-12-16T21:40+01:00 (story stories/2026-12-16_trade6_open.jpg, contexte entry_analysis export v5)",
-    "close": null,
+    "open": "skipped (clôturé avant publication ; story stories/2026-12-16_trade6_open.jpg préparée le 2026-12-16T21:40+01:00 jamais validée)",
+    "close": "prepared 2026-12-17T01:10+01:00 (carrousel posts/2026-12-17_trade6_close, affiche Trade #7, SL -1.02R -345.61 EUR, balance broker 9012.45)",
     "display_no": 7
   }
 }
