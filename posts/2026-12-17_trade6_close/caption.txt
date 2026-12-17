@@ -4,5 +4,6 @@ Entry: 3,646.55 → Exit: 3,672.89
 Exit: stop loss hit
 Result: -1.02R · -€345.61
 Duration: 3h21 (Wed 21:00 → Thu 00:21 CET)
+Takeaway: stop sat inside an unfilled bearish gap (3,667–3,676): price came back to fill it. Loss capped at 1R.
 Personal view, not financial advice. Trading involves risk of loss.
 #gold #xauusd #tradingbot #algotrading #goldtrading

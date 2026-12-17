@@ -118,6 +118,11 @@ def slide1(t, no, bal):
 
 
 # ------------------------------------------------------------------ slide 2 : detail
+def session_txt(t):
+    s = {"ny": "NY", "london": "London", "asia": "Asia"}.get((t.get("session") or "").lower())
+    return f" · {s} session" if s else ""
+
+
 def slide2(t, bal, xlabel, lesson):
     col = colour(t)
     r, pnl = t.get("r"), t.get("pnl_eur")
@@ -131,7 +136,7 @@ def slide2(t, bal, xlabel, lesson):
     dur_txt = (f"{int(dur // 60)}h{int(dur % 60):02d}" if dur >= 60 else f"{int(dur)} min") if dur is not None else "—"
     tile = lambda l, v, c: (f'<div style="background:#1A1815;border:1px solid {LINE};border-radius:28px;padding:26px 28px;'
                             f'display:flex;flex-direction:column;gap:8px"><span style="font-size:22px;color:{MUTED}">{e(l)}</span>'
-                            f'<span style="font-family:\'Space Grotesk\',sans-serif;font-size:{40 if len(v)<=8 else 32}px;white-space:nowrap;font-weight:700;color:{c};'
+                            f'<span style="font-family:\'Space Grotesk\',sans-serif;font-size:{40 if len(v)<=7 else 32}px;white-space:nowrap;font-weight:700;color:{c};'
                             f'font-variant-numeric:tabular-nums">{e(v)}</span></div>')
     tiles = [tile("P&L", money(pnl, True) if pnl is not None else "—", col), tile("Duration", dur_txt, INK)]
     if t.get("fees_eur") is not None:
@@ -158,24 +163,24 @@ def slide2(t, bal, xlabel, lesson):
                       BEAR if sl_hit else MUTED, INK if sl_hit else MUTED))
     lv.append(row(f'<span style="width:18px;height:18px;border-radius:4px;background:{col}"></span>',
                   "Exit" + (f" · {xlabel}" if xlabel else ""), t["exit"], col))
-    take = (f'<div style="background:#1A1815;border:1px solid {LINE};border-radius:36px;padding:36px 40px;display:flex;'
-            f'flex-direction:column;gap:16px"><span style="font-size:26px;letter-spacing:0.16em;text-transform:uppercase;'
+    take = (f'<div style="background:#1A1815;border:1px solid {LINE};border-radius:36px;padding:28px 40px;display:flex;'
+            f'flex-direction:column;gap:12px"><span style="font-size:26px;letter-spacing:0.16em;text-transform:uppercase;'
             f'color:{MUTED};font-weight:600">Takeaway</span><span style="font-size:28px;line-height:1.35;color:{GOLD}">'
             f'{e(lesson)}</span></div>') if lesson else ""
     badge_bg = "#15281D" if col == BULL else ("#2A1A15" if col == BEAR else "#1A1815")
     date_txt = rts.day_label(t["closed_at"]).rsplit(",", 1)[0]
-    inner = (f'<div style="display:flex;flex-direction:column;gap:24px">'
+    inner = (f'<div style="display:flex;flex-direction:column;gap:{18 if lesson else 24}px">'
              f'<div style="{HEAD}"><span style="color:{GOLD}">Trade closed · Gold</span><span style="color:{MUTED}">{e(date_txt)}</span></div>'
              f'<div style="display:flex;flex-direction:column;gap:10px">'
              f'<div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap">'
              f'<span style="font-family:\'Space Grotesk\',sans-serif;font-size:150px;line-height:1;font-weight:700;'
              f'letter-spacing:-0.03em;color:{col};font-variant-numeric:tabular-nums">{r_text(r) if r is not None else "—"}</span>'
              f'{rts.pill(reason, col, badge_bg, upper=True)}</div>'
-             f'<div style="font-size:30px;color:{INK};font-weight:500">{t["side"]} XAU/USD · {e(rts.setup_line(t))}</div>'
+             f'<div style="font-size:30px;color:{INK};font-weight:500">{t["side"]} XAU/USD · {e(rts.setup_line(t))}{e(session_txt(t))}</div>'
              f'<div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:12px">{pills}</div></div>'
              f'<div style="display:grid;grid-template-columns:repeat({len(tiles)},minmax(0,1fr));gap:20px">{"".join(tiles)}</div>'
              f'<div style="background:#1A1815;border:1px solid {LINE};border-radius:36px;padding:36px 40px;display:flex;'
-             f'flex-direction:column;gap:22px"><span style="font-size:26px;letter-spacing:0.16em;text-transform:uppercase;'
+             f'flex-direction:column;gap:16px"><span style="font-size:26px;letter-spacing:0.16em;text-transform:uppercase;'
              f'color:{MUTED};font-weight:600">Levels</span>{"".join(lv)}</div>{take}</div>')
     footer = (f'<div style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center">'
               f'<span style="font-family:\'Space Grotesk\',sans-serif;font-size:34px;font-weight:600">{rts.HANDLE}</span>'
