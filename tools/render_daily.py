@@ -133,6 +133,9 @@ def build_levels(levels):
     return LEVELS.substitute(n=len(tiles), tiles="".join(tiles))
 
 
+KEEP_PREV_LINE = False
+
+
 def build_chart(candles, levels, prev_close, price=None, height=430):
     """Graphique H1 en chandeliers (candles_h1 du JSON) + resistance / pivot du jour / cloture veille / support.
     Toutes les valeurs viennent du JSON du bot ; un niveau nul n'est pas trace. Aucune bougie -> chaine vide."""
@@ -156,8 +159,8 @@ def build_chart(candles, levels, prev_close, price=None, height=430):
         lines.append(("S1 support", piv["pivot_s1"], BULL, "2 6"))     # idem pour S1
     lines = [x for x in lines if x[1] is not None]
     kept = []                                # pas deux lignes au meme prix : < 0,1 % d'ecart -> on garde la premiere (prioritaire)
-    for x in lines:
-        if all(abs(x[1] - k[1]) > 0.001 * k[1] for k in kept):
+    for x in lines:                          # --keep-prev-close-line : la cloture veille est toujours tracee
+        if (KEEP_PREV_LINE and x[3] == "14 8") or all(abs(x[1] - k[1]) > 0.001 * k[1] for k in kept):
             kept.append(x)
     lines = kept
     W, H, L, R, T, B = 900, height, 4, 142, 16, 40
@@ -341,7 +344,11 @@ def main():
     ap.add_argument("--challenge", help="challenge_YYYY-MM-DD.json ; defaut : a cote du daily")
     ap.add_argument("--no-capital", action="store_true", help="ne pas afficher le capital")
     ap.add_argument("--bias-strength", help="nuance affichee apres le biais H4 du bot (ex. Weak)")
+    ap.add_argument("--keep-prev-close-line", action="store_true",
+                    help="tracer la cloture veille meme a moins de 0,1 %% d'un autre niveau")
     a = ap.parse_args()
+    global KEEP_PREV_LINE
+    KEEP_PREV_LINE = a.keep_prev_close_line
     doc = json.loads(Path(a.json).read_text(encoding="utf-8"))
     analysis = doc.get("analysis")
     if not analysis or analysis.get("price") is None:
