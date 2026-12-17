@@ -1,61 +1,61 @@
 {
- "_doc": "Etat des posts de trades (tache horaire :08). Ouverture = STORY 1080x1920, cloture = CARROUSEL 2 slides 1080x1350 (tools/render_trade_carousel.py). Par numero de trade : open/close = 'published <lien>' ou 'prepared <horodatage>' (apercu envoye, en attente du « publie » d'Ahmed). Ne jamais republier un trade marque 'published'.",
- "_numbering": {
-  "offset": -1,
-  "_doc": "Numero affiche = trade_no du bot - offset. Historique : offset 23 (trade 24 du bot = Trade #1, decide le 12/11/2026). Le journal v104 repart a 1 : trade_no 1 du 19/11 = Trade #2 (publie). Depuis le 19/11/2026 (decision d'Ahmed) offset = -1 : prochain trade du bot (trade_no 2) = Trade #3."
- },
- "23": {
-  "open": "skipped (avant automatisation)",
-  "close": "skipped (avant automatisation)"
- },
- "24": {
-  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4028680875592284283 (story ; le post de fil https://www.instagram.com/p/DfovbRUF2Tv/ est a supprimer a la main)",
-  "close": "published https://www.instagram.com/p/DfpAnPYjfFM/ (carrousel 2 slides, affiche Trade #1)",
-  "display_no": 1
- },
- "5": {
-  "open": "skipped (doublon du trade 4 : même db_id 31, ouvert 03/12 09:00 → 10:38 ; export de test v104 du 2026-12-03T18:44 avec numérotation décalée, mode test sans --challenge-start)",
-  "close": "skipped (doublon du trade 4 : même db_id 31, ouvert 03/12 09:00 → 10:38 ; export de test v104 du 2026-12-03T18:44 avec numérotation décalée, mode test sans --challenge-start)"
- },
- "1": {
-  "open": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)",
-  "close": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)"
- },
- "1_2026-11-19": {
-  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4033987629263826670 (story)",
-  "close": "published https://www.instagram.com/p/Df8I2Jzl5lO/ (carrousel 2 slides, affiche Trade #2 via --display-no)",
-  "_note": "trade_no 1 du journal v104 (db_id 28, ouvert 19/11 18:00) - nouveau trade, distinct de la cle '1' (doublon du 12/11). Numerotation affichee a confirmer par Ahmed.",
-  "display_no": 2
- },
- "2": {
-  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4038807487381983219 (story, affiche Trade #3, contexte enrichi via --why)",
-  "close": "published https://www.instagram.com/p/DgPE9hzDoWU/ (carrousel 2 slides, affiche Trade #3, avec lesson)",
-  "display_no": 3
- },
- "3": {
-  "open": "skipped (clôturé avant publication ; story stories/2026-11-27_trade3_open.jpg préparée le 2026-11-27T17:08+01:00 jamais validée)",
-  "close": "published https://www.instagram.com/p/DgR41yRlJ0d/ (carrousel 2 slides, affiche Trade #4, avec lesson)",
-  "display_no": 4
- },
- "4": {
-  "open": "skipped (clôturé avant publication ; story stories/2026-12-03_trade4_open.jpg préparée le 2026-12-03T09:36+01:00 jamais validée)",
-  "close": "published https://www.instagram.com/p/DggNc4YIZeR/ (carrousel 2 slides, affiche Trade #5, publié 2026-12-03 ~23:10 CET ; TP +3.50R +360.62 EUR, balance broker 8053.92 ; clôture corrigée à 14:21 / 5h21 par Ahmed, closed_at 10:38 du bot = bug)",
-  "display_no": 5
- },
- "5_2026-12-04": {
-  "open": "published https://www.instagram.com/stories/goldblessyou.xau/4044777824464914170 (story, affiche Trade #6)",
-  "close": "published https://www.instagram.com/p/Dgo342gl5lo/ (carrousel 2 slides, affiche Trade #6, +1.82R, P&L net +1303.23 EUR apres frais -14.85 EUR deduits des soldes broker (export bot : fees 0), balance broker 9357.15, avec lesson, publie 2026-12-07)",
-  "_note": "trade_no 5 du journal v104 (db_id 32, BUY ouvert 04/12 15:00) - nouveau trade, distinct de la cle '5' (doublon db_id 31). Affiche Trade #6 (offset -1).",
-  "display_no": 6
- },
- "6": {
-  "open": "skipped (clôturé avant publication ; story stories/2026-12-16_trade6_open.jpg préparée le 2026-12-16T21:40+01:00 jamais validée)",
-  "close": "published https://www.instagram.com/p/DhClJywlJ2K/ (carrousel 2 slides, affiche Trade #7, SL -1.02R -345.61 EUR, balance broker 9012.45, avec takeaway, publié 2026-12-17)",
-  "display_no": 7
- },
- "7": {
-  "open": "skipped (clôturé avant publication ; story stories/2026-12-17_trade7_open.jpg préparée le 2026-12-17T13:35+01:00 jamais validée)",
-  "close": "prepared 2026-12-17T19:35+01:00 (carrousel posts/2026-12-17_trade7_close, affiche Trade #8, SL -1.02R -331.77 EUR, balance broker 8680.68)",
-  "display_no": 8
- }
+  "_doc": "Etat des posts de trades (tache horaire :08). Ouverture = STORY 1080x1920, cloture = CARROUSEL 2 slides 1080x1350 (tools/render_trade_carousel.py). Par numero de trade : open/close = 'published <lien>' ou 'prepared <horodatage>' (apercu envoye, en attente du « publie » d'Ahmed). Ne jamais republier un trade marque 'published'.",
+  "_numbering": {
+    "offset": -1,
+    "_doc": "Numero affiche = trade_no du bot - offset. Historique : offset 23 (trade 24 du bot = Trade #1, decide le 12/11/2026). Le journal v104 repart a 1 : trade_no 1 du 19/11 = Trade #2 (publie). Depuis le 19/11/2026 (decision d'Ahmed) offset = -1 : prochain trade du bot (trade_no 2) = Trade #3."
+  },
+  "23": {
+    "open": "skipped (avant automatisation)",
+    "close": "skipped (avant automatisation)"
+  },
+  "24": {
+    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4028680875592284283 (story ; le post de fil https://www.instagram.com/p/DfovbRUF2Tv/ est a supprimer a la main)",
+    "close": "published https://www.instagram.com/p/DfpAnPYjfFM/ (carrousel 2 slides, affiche Trade #1)",
+    "display_no": 1
+  },
+  "5": {
+    "open": "skipped (doublon du trade 4 : même db_id 31, ouvert 03/12 09:00 → 10:38 ; export de test v104 du 2026-12-03T18:44 avec numérotation décalée, mode test sans --challenge-start)",
+    "close": "skipped (doublon du trade 4 : même db_id 31, ouvert 03/12 09:00 → 10:38 ; export de test v104 du 2026-12-03T18:44 avec numérotation décalée, mode test sans --challenge-start)"
+  },
+  "1": {
+    "open": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)",
+    "close": "skipped (doublon du trade 24 deja publie : journal bot renumerote en v104, trade_no 1 = meme trade du 12/11 08:00-11:20)"
+  },
+  "1_2026-11-19": {
+    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4033987629263826670 (story)",
+    "close": "published https://www.instagram.com/p/Df8I2Jzl5lO/ (carrousel 2 slides, affiche Trade #2 via --display-no)",
+    "_note": "trade_no 1 du journal v104 (db_id 28, ouvert 19/11 18:00) - nouveau trade, distinct de la cle '1' (doublon du 12/11). Numerotation affichee a confirmer par Ahmed.",
+    "display_no": 2
+  },
+  "2": {
+    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4038807487381983219 (story, affiche Trade #3, contexte enrichi via --why)",
+    "close": "published https://www.instagram.com/p/DgPE9hzDoWU/ (carrousel 2 slides, affiche Trade #3, avec lesson)",
+    "display_no": 3
+  },
+  "3": {
+    "open": "skipped (clôturé avant publication ; story stories/2026-11-27_trade3_open.jpg préparée le 2026-11-27T17:08+01:00 jamais validée)",
+    "close": "published https://www.instagram.com/p/DgR41yRlJ0d/ (carrousel 2 slides, affiche Trade #4, avec lesson)",
+    "display_no": 4
+  },
+  "4": {
+    "open": "skipped (clôturé avant publication ; story stories/2026-12-03_trade4_open.jpg préparée le 2026-12-03T09:36+01:00 jamais validée)",
+    "close": "published https://www.instagram.com/p/DggNc4YIZeR/ (carrousel 2 slides, affiche Trade #5, publié 2026-12-03 ~23:10 CET ; TP +3.50R +360.62 EUR, balance broker 8053.92 ; clôture corrigée à 14:21 / 5h21 par Ahmed, closed_at 10:38 du bot = bug)",
+    "display_no": 5
+  },
+  "5_2026-12-04": {
+    "open": "published https://www.instagram.com/stories/goldblessyou.xau/4044777824464914170 (story, affiche Trade #6)",
+    "close": "published https://www.instagram.com/p/Dgo342gl5lo/ (carrousel 2 slides, affiche Trade #6, +1.82R, P&L net +1303.23 EUR apres frais -14.85 EUR deduits des soldes broker (export bot : fees 0), balance broker 9357.15, avec lesson, publie 2026-12-07)",
+    "_note": "trade_no 5 du journal v104 (db_id 32, BUY ouvert 04/12 15:00) - nouveau trade, distinct de la cle '5' (doublon db_id 31). Affiche Trade #6 (offset -1).",
+    "display_no": 6
+  },
+  "6": {
+    "open": "skipped (clôturé avant publication ; story stories/2026-12-16_trade6_open.jpg préparée le 2026-12-16T21:40+01:00 jamais validée)",
+    "close": "published https://www.instagram.com/p/DhClJywlJ2K/ (carrousel 2 slides, affiche Trade #7, SL -1.02R -345.61 EUR, balance broker 9012.45, avec takeaway, publié 2026-12-17)",
+    "display_no": 7
+  },
+  "7": {
+    "open": "skipped (clôturé avant publication ; story stories/2026-12-17_trade7_open.jpg préparée le 2026-12-17T13:35+01:00 jamais validée)",
+    "close": "prepared 2026-12-17T19:35+01:00 (carrousel posts/2026-12-17_trade7_close, affiche Trade #8, SL -1.02R -331.77 EUR, balance broker 8680.68)",
+    "display_no": 8
+  }
 }
