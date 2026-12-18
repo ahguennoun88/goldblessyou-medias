@@ -57,5 +57,10 @@
     "open": "skipped (clôturé avant publication ; story stories/2026-12-17_trade7_open.jpg préparée le 2026-12-17T13:35+01:00 jamais validée)",
     "close": "published https://www.instagram.com/p/DhD5EbPnnpr/ (carrousel 2 slides, affiche Trade #8, SL -1.02R -331.77 EUR, balance broker 8680.68, avec takeaway, publié 2026-12-17)",
     "display_no": 8
+  },
+  "8": {
+    "open": "prepared 2026-12-18T08:36+01:00 (story stories/2026-12-18_trade8_open.jpg, contexte entry_analysis du JSON)",
+    "close": null,
+    "display_no": 9
   }
 }
