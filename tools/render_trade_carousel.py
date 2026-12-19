@@ -123,7 +123,7 @@ def session_txt(t):
     return f" · {s} session" if s else ""
 
 
-def slide2(t, bal, xlabel, lesson):
+def slide2(t, bal, xlabel, lesson, slippage=None):
     col = colour(t)
     r, pnl = t.get("r"), t.get("pnl_eur")
     reason = {"tp": "Take profit hit", "sl": "Stop loss hit"}.get(t.get("exit_reason"), "Closed")
@@ -141,7 +141,9 @@ def slide2(t, bal, xlabel, lesson):
     tiles = [tile("P&L", money(pnl, True) if pnl is not None else "—", col), tile("Duration", dur_txt, INK)]
     if t.get("fees_eur") is not None:
         tiles.append(tile("Fees", money(t["fees_eur"]), MUTED))
-    if r is not None and t.get("exit_reason") == "sl":
+    if slippage is not None:
+        tiles.append(tile("Slippage", slippage, MUTED))
+    elif r is not None and t.get("exit_reason") == "sl":
         tiles.append(tile("Slippage", f"{r + 1:+.2f}R", BEAR if r < -1 else BULL))
     elif t.get("exit_reason") == "tp" and t.get("rr_planned") and r is not None:
         tiles.append(tile("Planned R", f"{t['rr_planned']:g}R", GOLD))
@@ -194,6 +196,7 @@ def main():
     ap.add_argument("--out", required=True, help="dossier de sortie (slide1.jpg, slide2.jpg)")
     ap.add_argument("--display-no", type=int, help="numero affiche (defaut : trade_no - offset de trades_state.json)")
     ap.add_argument("--exit-label", help="motif de sortie affiche apres « Exit » (\"\" pour aucun ; defaut : deduit)")
+    ap.add_argument("--slippage", help="slippage affiche (texte, ex. \"-0.02R\") ; remplace le calcul automatique sur SL")
     ap.add_argument("--lesson", help="lecon (bloc Takeaway de la slide 2) ; sans elle, bloc omis")
     a = ap.parse_args()
     t = json.loads(Path(a.trade).read_text(encoding="utf-8"))["trade"]
@@ -205,7 +208,7 @@ def main():
     xl = exit_label(t, a.exit_label)
     out = Path(a.out)
     rts.render(slide1(t, no, bal), out / "slide1.jpg")
-    rts.render(slide2(t, bal, xl, a.lesson), out / "slide2.jpg")
+    rts.render(slide2(t, bal, xl, a.lesson, a.slippage), out / "slide2.jpg")
     print(f"OK {out}/slide1.jpg {out}/slide2.jpg | Trade #{no} | balance {bal} ({src}) | "
           f"fees {t.get('fees_eur')} | exit label {xl!r}")
 

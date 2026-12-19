@@ -2,7 +2,7 @@ Trade #9 closed: +0.82R 🟢
 SELL XAU/USD · Zone setup · London session
 Entry: 3,672.62 → Exit: 3,655.22
 Exit: locked in profit (TP 3,598.24 not reached)
-Result: +0.82R · +€259.65
+Result: +0.82R · +€259.65 · Fees: -€2.06 · Slippage: -0.02R
 Duration: 10h43 (08:00 → 18:43 CET)
 Takeaway: price reached 3,627.66 (about +2R open) but bounced back before the 3,598.24 target. The exit locked in +0.82R. On a low-ADX day (20), a 3.5R target was a stretch.
 Personal view, not financial advice. Trading involves risk of loss.
