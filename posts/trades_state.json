@@ -65,7 +65,7 @@
  },
  "9": {
   "open": "skipped (clôturé avant publication ; story stories/2026-12-18_trade9_open.jpg préparée le 2026-12-18T19:35+01:00 jamais validée)",
-  "close": "prepared 2026-12-21T19:45+01:00 (carrousel posts/2026-12-21_trade9_close re-rendu sur l'export bot du 21/12 19:05 : affiche Trade #10, SL -1.00R -117.02 EUR, lot 0.06, balance broker 8821.05, fees 0 ; remplace l'aperçu de 02:40 rendu avec lot 0.32 / -628.31 EUR)",
+  "close": "prepared 2026-12-22T11:30+01:00 (affiche Trade #10, SL -1.00R -117.02 EUR, balance broker 8821.05, avec takeaway ; story stories/2026-12-21_trade9_close.jpg et carrousel posts/2026-12-21_trade9_close prets, format a confirmer par Ahmed)",
   "display_no": 10
  }
 }

@@ -4,5 +4,6 @@ Entry: 3,655.79 → Exit: 3,676.75
 Exit: stop loss hit (TP 3,582.43 not reached)
 Result: -1.00R · -€117.02
 Duration: 54h17 (Fri 19:00 → Mon 01:17 CET)
+Takeaway: Short held over the weekend, close to breakeven at Friday's close (3,657.95). Gold rallied right after the Monday open and hit the stop at 01:17. Holding over the weekend adds risk. Loss capped at 1R.
 Personal view, not financial advice. Trading involves risk of loss.
 #gold #xauusd #tradingbot #algotrading #goldtrading
