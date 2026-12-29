@@ -1,0 +1,9 @@
+Trade #11 closed: +0.01R ⚪
+SELL XAU/USD · Zone setup · London session
+Entry: 3,594.23 → Exit: 3,594.10
+Exit: break-even stop (TP 3,523.67 not reached)
+Result: +0.01R · +€1.91
+Duration: 2h30 (12:00 → 14:30 CET)
+Takeaway: Sold at 3,594.23 in a range market (ADX 16.1). The stop had been moved to entry and was hit at 3,594.10 after 2h30. Flat result: once the stop sits at entry, the worst case is zero.
+Personal view, not financial advice. Trading involves risk of loss.
+#gold #xauusd #tradingbot #algotrading #goldtrading
