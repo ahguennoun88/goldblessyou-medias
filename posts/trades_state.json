@@ -72,5 +72,10 @@
   "open": "skipped (clôturé avant publication ; story stories/2026-12-29_trade10_open.jpg préparée le 2026-12-29T12:10+01:00 jamais validée)",
   "close": "prepared 2026-12-29T15:40+01:00 (carrousel posts/2026-12-29_trade10_close, affiche Trade #11, break-even +0.01R +1.91 EUR, balance broker 8822.96, fees 0, avec takeaway)",
   "display_no": 11
+ },
+ "11": {
+  "open": "prepared 2026-12-30T20:35+01:00 (story stories/2026-12-30_trade11_open.jpg, affiche Trade #12, contexte entry_analysis du JSON du trade)",
+  "close": null,
+  "display_no": 12
  }
 }
