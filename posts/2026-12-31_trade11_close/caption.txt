@@ -1,0 +1,9 @@
+Trade #12 closed: -1.01R 🔴
+SELL XAU/USD · Breakout retest setup · NY session
+Entry: 3,526.91 → Exit: 3,547.41
+Exit: stop loss hit (TP 3,492.28 not reached)
+Result: -1.01R · -€987.07
+Duration: 7h45 (Wed 20:00 → Thu 03:45 CET)
+Takeaway: Sold at 3526.91 with a bearish H4 bias and ADX 34. Overnight, price rallied back above the daily VWAP (3545) and hit the stop at 3547.41. Lesson: the trend signal failed, but the loss was held to about 1R, as planned.
+Personal view, not financial advice. Trading involves risk of loss.
+#gold #xauusd #tradingbot #algotrading #goldtrading
