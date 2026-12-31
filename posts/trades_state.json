@@ -83,7 +83,7 @@
   },
   "10": {
     "open": "skipped (clôturé avant publication ; db_id 38, story stories/2026-12-30_trade11_open.jpg préparée le 2026-12-30T20:35+01:00 jamais validée)",
-    "close": "prepared 2026-12-31T14:50+01:00 (carrousel posts/2026-12-31_trade10_close, affiche Trade #11, db_id 38, export du 2026-12-31T14:05 validé par Ahmed : break-even +0.01R +0.39 EUR, balance broker 8821.44, fees 0, avec takeaway)",
+    "close": "published https://www.instagram.com/p/DhnbwmqCSQf/ (carrousel 2 slides, affiche Trade #11, db_id 38, export du 2026-12-31 validé par Ahmed : break-even +0.01R +0.39 EUR, balance broker 8821.44, fees 0, avec takeaway, publié 2026-12-31)",
     "display_no": 11
   }
 }
