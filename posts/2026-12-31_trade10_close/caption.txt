@@ -1,0 +1,9 @@
+Trade #11 closed: +0.01R ⚪
+SELL XAU/USD · Breakout retest setup · NY session
+Entry: 3,526.91 → Exit: 3,526.90
+Exit: break-even stop (TP 3,492.28 not reached)
+Result: +0.01R · +€0.39
+Duration: 7h45 (Wed 20:00 → Thu 03:45 CET)
+Takeaway: Sold at 3,526.91 with a bearish H4 bias (ADX 34.1). Price dipped to 3,509.10, then rallied to 3,569.24, beyond the initial stop. The stop had been moved to entry and closed the trade flat: a would-be loss turned into zero.
+Personal view, not financial advice. Trading involves risk of loss.
+#gold #xauusd #tradingbot #algotrading #goldtrading

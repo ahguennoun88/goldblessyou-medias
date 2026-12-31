@@ -68,14 +68,22 @@
     "close": "published https://www.instagram.com/stories/goldblessyou.xau/4057704528732548697 (carte Trade #10) + https://www.instagram.com/stories/goldblessyou.xau/4057704567680112196 (detail avec takeaway) (STORY 2 pages a la demande d'Ahmed, publiees 2026-12-22 ; SL -1.00R -117.02 EUR, balance broker 8821.05, fees -0.20 EUR deduits des soldes broker (export bot : 0) ; 1re story 4057701348467896750 supprimee car sans fees ; carrousel posts/2026-12-21_trade9_close publie aussi dans le fil le 2026-12-22 : published https://www.instagram.com/p/DhQFv-njXV_/)",
     "display_no": 10
   },
-  "10": {
-    "open": "skipped (clôturé avant publication ; story stories/2026-12-29_trade10_open.jpg préparée le 2026-12-29T12:10+01:00 jamais validée)",
-    "close": "prepared 2026-12-29T15:40+01:00 (carrousel posts/2026-12-29_trade10_close, affiche Trade #11, break-even +0.01R +1.91 EUR, balance broker 8822.96, fees 0, avec takeaway)",
-    "display_no": 11
-  },
   "11": {
-    "open": "prepared 2026-12-30T20:35+01:00 (story stories/2026-12-30_trade11_open.jpg, affiche Trade #12, contexte entry_analysis du JSON du trade)",
-    "close": "prepared 2026-12-31T04:15+01:00 (carrousel posts/2026-12-31_trade11_close, affiche Trade #12 via --display-no 12 ; le bot a renumerote ce trade (db_id 38) en trade_no 10 dans trade_2026-12-31_trade10.json ; SL -1.01R -987.07 EUR, balance broker 7833.98, fees 0, avec takeaway)",
-    "display_no": 12
+    "open": "skipped (même trade que la clé '10' : db_id 38, renuméroté par le bot de trade_no 11 en 10)",
+    "close": "skipped (même trade que la clé '10' ; ancien carrousel posts/2026-12-31_trade11_close (-1.01R) écarté par Ahmed le 2026-12-31 : le nouvel export est le bon)"
+  },
+  "10_db37": {
+    "open": "skipped (ignoré à la demande d'Ahmed le 2026-12-31 : trade db_id 37 du 29/12 retiré du journal du bot, qui a renuméroté db_id 38 en trade_no 10)",
+    "close": "skipped (ignoré à la demande d'Ahmed le 2026-12-31 ; carrousel posts/2026-12-29_trade10_close préparé le 2026-12-29T15:40+01:00 jamais publié)",
+    "_previous": {
+      "open": "skipped (clôturé avant publication ; story stories/2026-12-29_trade10_open.jpg préparée le 2026-12-29T12:10+01:00 jamais validée)",
+      "close": "prepared 2026-12-29T15:40+01:00 (carrousel posts/2026-12-29_trade10_close, affiche Trade #11, break-even +0.01R +1.91 EUR, balance broker 8822.96, fees 0, avec takeaway)",
+      "display_no": 11
+    }
+  },
+  "10": {
+    "open": "skipped (clôturé avant publication ; db_id 38, story stories/2026-12-30_trade11_open.jpg préparée le 2026-12-30T20:35+01:00 jamais validée)",
+    "close": "prepared 2026-12-31T14:50+01:00 (carrousel posts/2026-12-31_trade10_close, affiche Trade #11, db_id 38, export du 2026-12-31T14:05 validé par Ahmed : break-even +0.01R +0.39 EUR, balance broker 8821.44, fees 0, avec takeaway)",
+    "display_no": 11
   }
 }
